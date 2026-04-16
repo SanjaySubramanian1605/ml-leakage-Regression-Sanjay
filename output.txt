@@ -1,0 +1,18 @@
+=== Model Parameters ===
+Intercept: 1.6588853279822189
+Coefficients:
+area_sqft: 0.04919857578170611
+num_bedrooms: 9.973370682486316
+age_years: -0.30008669998426996
+
+=== Actual vs Predicted (First 5) ===
+Actual: 94.38, Predicted: 90.81
+Actual: 112.61, Predicted: 113.91
+Actual: 80.12, Predicted: 81.83
+Actual: 90.43, Predicted: 100.29
+Actual: 143.48, Predicted: 140.02
+
+=== Model Evaluation ===
+MAE: 4.1393835499211065
+RMSE: 4.963948207737422
+R2 Score: 0.9832306046148368
